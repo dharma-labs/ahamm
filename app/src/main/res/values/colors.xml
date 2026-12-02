@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ================= AHAM design tokens ================= -->
+    <!-- Warm ivory / sandstone / ink -->
+    <color name="aham_ivory">#FFFFFF</color>
+    <color name="aham_paper">#FFFFFF</color>
+    <color name="aham_sand">#EDE7DA</color>
+    <color name="aham_sandstone">#D9C5A5</color>
+    <color name="aham_ink">#0B0B0A</color>
+    <color name="aham_ink_muted">#6B635A</color>
+    <color name="aham_terracotta">#A65F43</color>
+    <color name="aham_terracotta_dark">#8C4B33</color>
+    <color name="aham_olive">#777B5B</color>
+    <color name="aham_brass">#A68B5B</color>
+
+    <!-- Charcoal / stone -->
+    <color name="aham_charcoal">#0B0B0A</color>
+    <color name="aham_charcoal_surface">#1E1E1B</color>
+    <color name="aham_charcoal_alt">#26261F</color>
+    <color name="aham_stone">#B9AD9A</color>
+    <color name="aham_black">#000000</color>
+    <color name="aham_black_surface">#161614</color>
+    <color name="aham_terracotta_light">#C9805F</color>
+    <color name="aham_olive_light">#9AA07C</color>
+    <color name="aham_brass_light">#C0A579</color>
+
+    <!-- Hairlines -->
+    <color name="aham_outline_light">#29A68B5B</color>
+    <color name="aham_outline_dark">#33B9AD9A</color>
+
+    <color name="contrastColor">@color/aham_ink</color>
+    <color name="defaultIconTint">@color/aham_ink</color>
+
+    <color name="ic_launcher_background">#0B0B0A</color>
+
+    <color name="placeholder_background">#D9C5A5</color>
+    <color name="placeholder_foreground">#A68B5B</color>
+
+    <!-- ================= Light theme ================= -->
+    <color name="light_background_color">#FFFFFF</color>
+    <color name="light_dialog_background_color">#FFFFFF</color>
+    <color name="light_settings_accent_color">#A65F43</color>
+    <color name="light_separator_color">#1F1E1B18</color>
+    <color name="light_ripple_color">#1FA65F43</color>
+    <color name="light_selected_color">#14A65F43</color>
+    <color name="light_contrast_background_color">#14A68B5B</color>
+    <color name="light_shadow_start_color">#40000000</color>
+    <color name="light_license_background_color">#FBF8F2</color>
+    <color name="light_license_text_color">#1E1B18</color>
+    <color name="light_card_item_background_color">#FFFFFF</color>
+    <color name="light_card_item_contrast_color">#EDE7DA</color>
+    <color name="light_border_color">#29A68B5B</color>
+
+    <!-- ================= Dark theme ================= -->
+    <color name="dark_background_color">#0B0B0A</color>
+    <color name="dark_dialog_background_color">#141412</color>
+    <color name="dark_settings_accent_color">#C9805F</color>
+    <color name="dark_separator_color">#1AEDE8DE</color>
+    <color name="dark_ripple_color">#1FC9805F</color>
+    <color name="dark_selected_color">#24C9805F</color>
+    <color name="dark_contrast_background_color">#14C9805F</color>
+    <color name="dark_shadow_start_color">#82000000</color>
+    <color name="dark_license_background_color">#1E1E1B</color>
+    <color name="dark_license_text_color">#EDE8DE</color>
+    <color name="dark_queue_background_color">#F2171715</color>
+    <color name="dark_card_item_background_color">#1E1E1B</color>
+    <color name="dark_card_item_contrast_color">#26261F</color>
+    <color name="dark_border_color">#33B9AD9A</color>
+
+    <!-- ================= Black theme ================= -->
+    <color name="black_background_color">#000000</color>
+    <color name="black_settings_accent_color">@color/dark_settings_accent_color</color>
+    <color name="black_separator_color">#1AEDE8DE</color>
+    <color name="black_contrast_background_color">#14C0A579</color>
+    <color name="black_card_item_background_color">#161614</color>
+    <color name="black_card_item_contrast_color">#1C1C19</color>
+    <color name="black_border_color">#29B9AD9A</color>
+
+    <!-- ================= Miscellaneous ================= -->
+    <color name="queue_background_color">@color/dark_queue_background_color</color>
+    <color name="drawer_header_font_color">#F2F4F0E8</color>
+    <color name="duration_background_color">#B3121110</color>
+    <color name="live_duration_background_color">#C8A65F43</color>
+    <color name="playlist_stream_count_background_color">#E61E1B18</color>
+    <color name="duration_text_color">#EEF4F0E8</color>
+    <color name="video_overlay_color">#4D1E1B18</color>
+
+    <color name="subscribe_text_color">#F4F0E8</color>
+    <color name="subscribed_background_color">#EDE7DA</color>
+    <color name="subscribed_text_color">#6B635A</color>
+
+    <color name="player_scrim_color">#3D10100F</color>
+    <color name="transparent_background_color">#00000000</color>
+    <color name="selected_background_color">#1FA68B5B</color>
+
+    <!-- GigaGet theme -->
+    <color name="bluegray">#777B5B</color>
+
+    <!-- GigaGet download progress colours -->
+    <color name="audio_left_to_load_color">#D9C5A5</color>
+    <color name="audio_already_load_color">#777B5B</color>
+    <color name="video_left_to_load_color">#D9C5A5</color>
+    <color name="video_already_load_color">#A65F43</color>
+    <color name="subtitle_left_to_load_color">#C0A579</color>
+    <color name="subtitle_already_load_color">#A68B5B</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="white_secondary">#C9CACB</color>
+
+    <color name="gray">#616161</color>
+
+    <color name="black">#000</color>
+
+</resources>

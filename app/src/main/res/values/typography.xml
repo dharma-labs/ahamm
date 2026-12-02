@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- AHAM type scale. Inter for the interface, Tiro Devanagari Hindi for the
+         अहम् wordmark only. Sizes follow a 28/20/17/15/14/12/11 editorial ramp. -->
+
+    <style name="TextAppearance.Aham.Display" parent="TextAppearance.AppCompat.Headline">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:letterSpacing">0.0</item>
+        <item name="android:textColor">?android:textColorPrimary</item>
+    </style>
+
+    <style name="TextAppearance.Aham.Title" parent="TextAppearance.AppCompat.Title">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">?android:textColorPrimary</item>
+    </style>
+
+    <style name="TextAppearance.Aham.Heading" parent="TextAppearance.AppCompat.Subhead">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:textColor">?android:textColorPrimary</item>
+    </style>
+
+    <style name="TextAppearance.Aham.Subtitle" parent="TextAppearance.AppCompat.Medium">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">?android:textColorPrimary</item>
+    </style>
+
+    <style name="TextAppearance.Aham.Body" parent="TextAppearance.AppCompat.Body1">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:lineSpacingMultiplier">1.35</item>
+        <item name="android:textColor">?android:textColorPrimary</item>
+    </style>
+
+    <style name="TextAppearance.Aham.Caption" parent="TextAppearance.AppCompat.Caption">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/aham_ink_muted</item>
+    </style>
+
+    <style name="TextAppearance.Aham.Overline" parent="TextAppearance.AppCompat.Caption">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.16</item>
+        <item name="android:textColor">?attr/actionColor</item>
+    </style>
+
+    <style name="TextAppearance.Aham.Wordmark" parent="TextAppearance.AppCompat.Title">
+        <item name="android:fontFamily">@font/tiro_devanagari_regular</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textColor">?android:textColorPrimary</item>
+    </style>
+
+    <style name="TextAppearance.Aham.WordmarkLatin" parent="TextAppearance.AppCompat.Title">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.22</item>
+        <item name="android:textColor">?android:textColorPrimary</item>
+    </style>
+
+</resources>

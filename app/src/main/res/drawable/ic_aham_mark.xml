@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AHAM mark: a white butterfly. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M52,34 C44,20 26,18 22,32 C18,46 34,54 52,52 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M56,34 C64,20 82,18 86,32 C90,46 74,54 56,52 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M52,56 C42,58 36,70 42,76 C48,82 52,70 52,62 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M56,56 C66,58 72,70 66,76 C60,82 56,70 56,62 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M52.6,32 h2.8 v44 h-2.8 z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M52,33 C48,24 44,20 40,18 L41,16 C46,19 50,24 54,32 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M56,33 C60,24 64,20 68,18 L67,16 C62,19 58,24 54,32 Z" />
+</vector>

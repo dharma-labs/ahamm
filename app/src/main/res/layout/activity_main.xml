@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AHAM shell: content + mini player stay inside the coordinator, the four-tab
+     bottom navigation is a sibling so lists never scroll underneath it. -->
+<org.schabi.newpipe.views.FocusAwareDrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <org.schabi.newpipe.views.FocusAwareCoordinator
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <androidx.fragment.app.FragmentContainerView
+                android:id="@+id/fragment_holder"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginTop="?attr/actionBarSize" />
+
+            <include
+                android:id="@+id/toolbar_layout"
+                layout="@layout/toolbar_layout" />
+
+            <androidx.fragment.app.FragmentContainerView
+                android:id="@+id/fragment_player_holder"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_gravity="center_horizontal"
+                app:behavior_hideable="true"
+                app:behavior_peekHeight="0dp"
+                app:layout_behavior="org.schabi.newpipe.player.gesture.CustomBottomSheetBehavior" />
+        </org.schabi.newpipe.views.FocusAwareCoordinator>
+
+        <View
+            android:id="@+id/aham_nav_divider"
+            style="@style/Aham.Hairline" />
+
+        <com.google.android.material.bottomnavigation.BottomNavigationView
+            android:id="@+id/aham_bottom_nav"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="?attr/windowBackground"
+            android:elevation="0dp"
+            app:itemIconSize="22dp"
+            app:itemIconTint="@color/selector_bottom_nav_item"
+            app:itemTextColor="@color/selector_bottom_nav_item"
+            app:labelVisibilityMode="labeled"
+            app:menu="@menu/aham_bottom_nav" />
+    </LinearLayout>
+
+    <!-- AHAM opening overlay: अहम् by Dharmendra, fades away on its own -->
+    <LinearLayout
+        android:id="@+id/aham_splash"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/aham_charcoal"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_aham_mark"
+            app:tint="@color/aham_ivory" />
+
+        <org.schabi.newpipe.views.NewPipeTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:fontFamily="@font/tiro_devanagari_regular"
+            android:text="@string/aham_wordmark_devanagari"
+            android:textColor="@color/aham_ivory"
+            android:textSize="40sp" />
+
+        <org.schabi.newpipe.views.NewPipeTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:fontFamily="@font/inter_regular"
+            android:letterSpacing="0.08"
+            android:text="@string/aham_splash_byline"
+            android:textColor="@color/aham_stone"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    </FrameLayout>
+
+    <include
+        android:id="@+id/drawer_layout"
+        layout="@layout/drawer_layout" />
+
+</org.schabi.newpipe.views.FocusAwareDrawerLayout>

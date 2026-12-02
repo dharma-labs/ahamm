@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AHAM Library: a quiet index of the four personal collections. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/windowBackground"
+    android:fillViewport="true"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="32dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="24dp"
+            android:paddingTop="20dp"
+            android:paddingEnd="14dp">
+
+            <org.schabi.newpipe.views.NewPipeTextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/aham_library_overline"
+                android:textAppearance="@style/TextAppearance.Aham.Overline" />
+
+            <ImageButton
+                android:id="@+id/aham_library_theme_button"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/aham_toggle_theme"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_palette"
+                android:tint="?attr/actionColor" />
+        </LinearLayout>
+
+        <org.schabi.newpipe.views.NewPipeTextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="24dp"
+            android:paddingTop="6dp"
+            android:paddingEnd="24dp"
+            android:text="@string/aham_library_title"
+            android:textAppearance="@style/TextAppearance.Aham.Display" />
+
+        <View
+            style="@style/Aham.Hairline"
+            android:layout_marginTop="20dp" />
+
+        <LinearLayout
+            android:id="@+id/aham_library_history"
+            style="@style/Aham.LibraryRow">
+
+            <ImageView
+                style="@style/Aham.LibraryRow.Icon"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_aham_row_history" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <org.schabi.newpipe.views.NewPipeTextView
+                    style="@style/Aham.LibraryRow.Title"
+                    android:text="@string/action_history" />
+
+                <org.schabi.newpipe.views.NewPipeTextView
+                    style="@style/Aham.LibraryRow.Subtitle"
+                    android:text="@string/aham_library_history_subtitle" />
+            </LinearLayout>
+
+            <ImageView
+                style="@style/Aham.LibraryRow.Chevron"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_aham_chevron" />
+        </LinearLayout>
+        <View style="@style/Aham.Hairline" android:layout_marginStart="66dp" />
+        <LinearLayout
+            android:id="@+id/aham_library_playlists"
+            style="@style/Aham.LibraryRow">
+
+            <ImageView
+                style="@style/Aham.LibraryRow.Icon"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_aham_row_playlists" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <org.schabi.newpipe.views.NewPipeTextView
+                    style="@style/Aham.LibraryRow.Title"
+                    android:text="@string/tab_bookmarks" />
+
+                <org.schabi.newpipe.views.NewPipeTextView
+                    style="@style/Aham.LibraryRow.Subtitle"
+                    android:text="@string/aham_library_playlists_subtitle" />
+            </LinearLayout>
+
+            <ImageView
+                style="@style/Aham.LibraryRow.Chevron"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_aham_chevron" />
+        </LinearLayout>
+        <View style="@style/Aham.Hairline" android:layout_marginStart="66dp" />
+        <LinearLayout
+            android:id="@+id/aham_library_downloads"
+            style="@style/Aham.LibraryRow">
+
+            <ImageView
+                style="@style/Aham.LibraryRow.Icon"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_aham_row_downloads" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <org.schabi.newpipe.views.NewPipeTextView
+                    style="@style/Aham.LibraryRow.Title"
+                    android:text="@string/downloads" />
+
+                <org.schabi.newpipe.views.NewPipeTextView
+                    style="@style/Aham.LibraryRow.Subtitle"
+                    android:text="@string/aham_library_downloads_subtitle" />
+            </LinearLayout>
+
+            <ImageView
+                style="@style/Aham.LibraryRow.Chevron"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_aham_chevron" />
+        </LinearLayout>
+        <View style="@style/Aham.Hairline" android:layout_marginStart="66dp" />
+        <LinearLayout
+            android:id="@+id/aham_library_subscriptions"
+            style="@style/Aham.LibraryRow">
+
+            <ImageView
+                style="@style/Aham.LibraryRow.Icon"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_aham_nav_subscriptions" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <org.schabi.newpipe.views.NewPipeTextView
+                    style="@style/Aham.LibraryRow.Title"
+                    android:text="@string/aham_nav_subscriptions" />
+
+                <org.schabi.newpipe.views.NewPipeTextView
+                    style="@style/Aham.LibraryRow.Subtitle"
+                    android:text="@string/aham_library_subscriptions_subtitle" />
+            </LinearLayout>
+
+            <ImageView
+                style="@style/Aham.LibraryRow.Chevron"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_aham_chevron" />
+        </LinearLayout>
+        <View style="@style/Aham.Hairline" android:layout_marginStart="66dp" />
+
+        <LinearLayout
+            android:id="@+id/aham_library_settings"
+            style="@style/Aham.LibraryRow">
+
+            <ImageView
+                style="@style/Aham.LibraryRow.Icon"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_settings" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <org.schabi.newpipe.views.NewPipeTextView
+                    style="@style/Aham.LibraryRow.Title"
+                    android:text="@string/settings" />
+
+                <org.schabi.newpipe.views.NewPipeTextView
+                    style="@style/Aham.LibraryRow.Subtitle"
+                    android:text="@string/aham_settings_subtitle" />
+            </LinearLayout>
+
+            <ImageView
+                style="@style/Aham.LibraryRow.Chevron"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_aham_chevron" />
+        </LinearLayout>
+
+        <View style="@style/Aham.Hairline" android:layout_marginStart="66dp" />
+
+        <LinearLayout
+            android:id="@+id/aham_library_theme"
+            style="@style/Aham.LibraryRow">
+
+            <ImageView
+                style="@style/Aham.LibraryRow.Icon"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_palette" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <org.schabi.newpipe.views.NewPipeTextView
+                    style="@style/Aham.LibraryRow.Title"
+                    android:text="@string/aham_toggle_theme" />
+
+                <org.schabi.newpipe.views.NewPipeTextView
+                    android:id="@+id/aham_library_theme_summary"
+                    style="@style/Aham.LibraryRow.Subtitle"
+                    android:text="@string/aham_theme_subtitle_dark" />
+            </LinearLayout>
+
+            <ImageView
+                style="@style/Aham.LibraryRow.Chevron"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_aham_chevron" />
+        </LinearLayout>
+
+        <org.schabi.newpipe.views.NewPipeTextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="24dp"
+            android:paddingTop="28dp"
+            android:paddingEnd="32dp"
+            android:text="@string/aham_library_nav_hint"
+            android:textAppearance="@style/TextAppearance.Aham.Caption" />
+
+        <org.schabi.newpipe.views.NewPipeTextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="24dp"
+            android:paddingTop="10dp"
+            android:paddingEnd="32dp"
+            android:fontFamily="@font/inter_medium"
+            android:text="@string/aham_built_by"
+            android:textColor="?attr/colorAccent"
+            android:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>

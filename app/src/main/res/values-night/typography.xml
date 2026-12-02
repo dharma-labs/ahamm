@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Night overrides: only the two appearances that hardcode a light-mode tint. -->
+    <style name="TextAppearance.Aham.Caption" parent="TextAppearance.AppCompat.Caption">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/aham_stone</item>
+    </style>
+
+    <style name="TextAppearance.Aham.Overline" parent="TextAppearance.AppCompat.Caption">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.16</item>
+        <item name="android:textColor">?attr/actionColor</item>
+    </style>
+</resources>
