@@ -85,6 +85,17 @@
         <org.schabi.newpipe.views.NewPipeTextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:fontFamily="@font/doto_variable"
+            android:fontVariationSettings="'wght' 700"
+            android:letterSpacing="0.16"
+            android:text="@string/aham_wordmark_latin"
+            android:textColor="@color/aham_ivory"
+            android:textSize="30sp" />
+
+        <org.schabi.newpipe.views.NewPipeTextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
             android:layout_marginTop="10dp"
             android:fontFamily="@font/inter_regular"
             android:letterSpacing="0.08"
